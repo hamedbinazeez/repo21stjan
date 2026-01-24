@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="2" time="0.161256">
+<testcase classname="My Title of this feature" name="search call" time="0.161221">
+<system-out><![CDATA[Given : this is valid call..................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="My Title of this feature" name="search forms" time="0.000035">
+<system-out><![CDATA[Given : this is valid froms.................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
