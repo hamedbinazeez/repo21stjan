@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="PractiseSuite">
+  <!-- <test thread-count="2" name="Test" parallel = "methods" > -->
+   <test thread-count="2" name="Test" parallel = "classes" >
+  <parameter name="browser" value = "edge"></parameter>
+  	<parameter name="val1" value="1" ></parameter>
+	<parameter name="val2" value="2"></parameter>
+	<parameter name ="myname" value ="hamed"></parameter>
+	
+
+    <classes>
+     <!--  <class name="testNGfeatures.firstDemoTestNG"/>   -->
+     <!-- <class name="testNGfeatures.firstDemoTestNG"/> -->
+      <class name="testNGfeatures.SecondDemoTestNG"/>
+     
+    <!--  <class name="testNGfeatures.listenersclass"/> -->  
+    </classes>
+  </test> 
+</suite> 

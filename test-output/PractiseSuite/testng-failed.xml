@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [PractiseSuite]">
+  <test name="Test(failed)" parallel="classes">
+    <parameter name="val2" value="2"/>
+    <parameter name="browser" value="edge"/>
+    <parameter name="val1" value="1"/>
+    <parameter name="myname" value="hamed"/>
+    <classes>
+      <class name="testNGfeatures.SecondDemoTestNG">
+        <methods>
+          <include name="logotest"/>
+          <include name="amethod"/>
+          <include name="SetUp"/>
+          <include name="Titletest"/>
+        </methods>
+      </class> <!-- testNGfeatures.SecondDemoTestNG -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [PractiseSuite] -->
